@@ -1,0 +1,30 @@
+{
+  "employees": [
+    {
+      "ename": "Gowrishankar",
+      "email": "gowrishankar@gmail.com",
+      "designation": "CEO",
+      "id": "103"
+    },
+    {
+      "id": "104",
+      "ename": "Mani",
+      "email": "mani@gmail.com",
+      "designation": "Fresher"
+    },
+    {
+      "id": "105",
+      "ename": "Vignesh",
+      "email": "vickki@gmail.com",
+      "designation": "Data Analyst"
+    },
+    {
+      "ename": "Giri",
+      "email": "giri@gmail.com",
+      "designation": "Senior Developer",
+      "id": "QUC3YmNTOAE"
+    }
+  ],
+  "student": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
